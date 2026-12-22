@@ -1,2 +1,5 @@
-# codeaibc-ghaziakhan-dry-cleaning-laundry
-dry-cleaning-laundry by Ghazia Khan
+# dry-cleaning-laundry
+
+Built by **Ghazia Khan** with CodeAIBC Studio.
+
+Live website: https://codeaibc.commandercity.org/ghaziakhan/dry-cleaning-laundry/
